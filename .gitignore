@@ -5,3 +5,9 @@ scan_log.csv
 __pycache__/
 *.pyc
 venv/
+.bash_history
+.ssh/id_rsa*
+*.log
+__pycache__/
+.cache/
+nohup.out
